@@ -4,28 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Retrospectiva 2026 — Instrumental Sesc Brasil</title>
+  <meta name="description" content="Retrospectiva visual da temporada 2026 do Instrumental Sesc Brasil: 39 shows no Teatro Anchieta, Centenário de Moacir Santos, Top 5 Gêneros, Top 5 Músicas, Instrumentos e Flashback 2016." />
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --background: #09090b;
-      --foreground: #fafafa;
-      --card: #121216;
-      --border: #27272a;
-      --muted-foreground: #a1a1aa;
-      --primary: #1ED760;
-    }
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --background: #070b14;
+      --foreground: #f8f7f4;
+      --card: #0c1424;
+      --border: rgba(255, 255, 255, 0.14);
+      --muted-foreground: #b4bac6;
+      --primary: #f59e0b;
     }
     @font-face {
       font-family: 'ISBKnockoutTall';
       src: url('fonts/Knockout-HTF31-JuniorMiddlewt.otf') format('opentype');
-      font-weight: 400 900;
-      font-style: normal;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: 'ISBKnockoutMid';') format('opentype');
       font-weight: 400 900;
       font-style: normal;
       font-display: swap;
@@ -38,43 +33,36 @@
       font-display: swap;
     }
 
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
     .font-isb-tall {
       font-family: 'ISBKnockoutTall', 'Arial Narrow', Impact, sans-serif;
-      letter-spacing: 0.015em;
+      letter-spacing: 0.012em;
     }
     .font-isb-mid {
       font-family: 'ISBKnockoutMid', 'Arial Narrow', Impact, sans-serif;
       letter-spacing: 0.02em;
     }
-
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
-      50% { transform: translateY(-10px) rotate(2deg) scale(1.03); }
+    .font-mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     }
+
     @keyframes pulseBar {
-      0%, 100% { transform: scaleY(0.3); }
+      0%, 100% { transform: scaleY(0.32); }
       50% { transform: scaleY(1); }
     }
     @keyframes slideUp {
-      from { opacity: 0; transform: translateY(16px); }
+      from { opacity: 0; transform: translateY(14px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    @keyframes spinSlow {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    .anim-float { animation: floatSlow 6s ease-in-out infinite; }
     .anim-slide { animation: slideUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-    .anim-spin { animation: spinSlow 16s linear infinite; }
     .eq-bar { transform-origin: bottom; animation: pulseBar 1.1s ease-in-out infinite; }
 
-    .wrapped-noise {
-      background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 0);
-      background-size: 16px 16px;
-    }
-    .stage-beam {
-      background: conic-gradient(from 195deg at 50% -15%, transparent 0deg, rgba(255,255,255,0.11) 20deg, transparent 42deg);
-    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #070b14; }
+    ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen p-3 sm:p-6">
@@ -83,8 +71,8 @@
     <!-- TOP HEADER -->
     <header class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[var(--border)]">
       <div class="flex items-center gap-3 min-w-0">
-        <div class="w-11 h-11 rounded-xl flex items-center justify-center font-isb-tall text-xl tracking-wider shrink-0 border border-white/15"
-             style="background: linear-gradient(135deg, #09090B 0%, #18181B 55%, #FF5A1F 130%); color: #FAFAFA;">
+        <div class="w-11 h-11 rounded-xl flex items-center justify-center font-isb-tall text-xl tracking-wider shrink-0 border border-white/20"
+             style="background: linear-gradient(145deg, #0B1D3A 0%, #8C1D2E 58%, #D97706 125%); color: #FFF8EB;">
           ISB
         </div>
         <div class="min-w-0">
@@ -92,12 +80,12 @@
             <h1 class="font-isb-mid text-xl sm:text-2xl uppercase tracking-wide truncate">
               Instrumental Sesc Brasil — Retrospectiva 2026
             </h1>
-            <span class="px-2.5 py-0.5 text-xs font-isb-mid uppercase tracking-wider rounded-full bg-[var(--card)] border border-[var(--border)] text-[#1ED760]">
+            <span class="px-2.5 py-0.5 text-xs font-isb-mid uppercase tracking-wider rounded-full border border-amber-400/40 text-amber-300">
               DESDE 1990 • 36 ANOS
             </span>
           </div>
           <p class="text-xs text-[var(--muted-foreground)] truncate">
-            Jogando luz sobre a música instrumental brasileira • 39 shows de março a novembro no Teatro Anchieta
+            39 shows de março a novembro no Teatro Anchieta • Sesc Consolação
           </p>
         </div>
       </div>
@@ -112,61 +100,55 @@
             🎛️ Painel Completo
           </button>
         </div>
-        <button onclick="toggleEditModal()" class="px-3 py-2 rounded-lg text-xs font-semibold bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors flex items-center gap-1.5">
+        <button onclick="toggleEditModal()" class="px-3 py-2 rounded-lg text-xs font-semibold bg-[var(--card)] border border-[var(--border)] hover:border-amber-400 transition-colors flex items-center gap-1.5">
           <span>✏️ Editar Dados</span>
         </button>
       </div>
     </header>
 
     <!-- ========================================================= -->
-    <!-- VIEW 1: INTERACTIVE STORIES (10 CARDS)                    -->
+    <!-- VIEW 1: INTERACTIVE POSTER STORIES (10 CARDS)             -->
     <!-- ========================================================= -->
     <div id="viewStory" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-      <!-- Left: 9:16 Wrapped Story Frame -->
+      <!-- Left: 9:16 Poster Story Frame -->
       <div class="lg:col-span-5 flex flex-col items-center">
         <div id="storyCard"
-             class="relative w-full max-w-[375px] aspect-[9/16] rounded-[28px] overflow-hidden shadow-2xl border-2 border-white/15 select-none flex flex-col justify-between p-5 text-white transition-all duration-500"
-             style="background: radial-gradient(circle at 20% 15%, #09090B 0%, #18181B 60%, #000000 100%);">
+             class="relative w-full max-w-[390px] aspect-[9/16] rounded-[28px] overflow-hidden shadow-2xl border border-white/15 select-none flex flex-col justify-between p-6 text-[#FFF8EB] transition-all duration-500">
 
-          <!-- ISB Spotlight Beams + Wrapped Grain -->
-          <div class="absolute inset-0 stage-beam pointer-events-none"></div>
-          <div class="absolute inset-0 wrapped-noise opacity-30 pointer-events-none"></div>
-          <div id="bgOrb1" class="absolute -top-16 -right-16 w-56 h-56 rounded-full blur-2xl opacity-45 anim-float pointer-events-none"
-               style="background: #1ED760;"></div>
-          <div id="bgOrb2" class="absolute -bottom-20 -left-16 w-64 h-64 rounded-full blur-3xl opacity-40 anim-float pointer-events-none"
-               style="background: #FF5A1F; animation-delay: -3s;"></div>
+          <!-- Dynamic Poster SVG Pattern Background -->
+          <div id="posterPattern" class="absolute inset-0 pointer-events-none"></div>
 
           <!-- Top Progress Bars + ISB Header -->
-          <div class="relative z-20 space-y-2.5">
+          <div class="relative z-20 space-y-3">
             <div id="progressContainer" class="grid grid-cols-10 gap-1"></div>
 
-            <div class="flex items-center justify-between text-xs">
-              <div class="flex items-center gap-1.5 font-isb-mid uppercase tracking-wider text-white/95 text-sm">
-                <span class="inline-block w-2 h-2 rounded-full bg-[#1ED760]"></span>
-                <span>ISB • RETROSPECTIVA 2026</span>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 font-isb-mid uppercase tracking-wider text-white/95 text-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-amber-300"></span>
+                <span>INSTRUMENTAL SESC BRASIL • 2026</span>
               </div>
               <div class="flex items-center gap-2">
                 <div class="flex items-end gap-0.5 h-3.5" title="Som ao vivo">
-                  <span class="w-0.5 h-3 bg-[#1ED760] eq-bar" style="animation-delay:0s"></span>
-                  <span class="w-0.5 h-3.5 bg-[#1ED760] eq-bar" style="animation-delay:0.2s"></span>
-                  <span class="w-0.5 h-2.5 bg-[#1ED760] eq-bar" style="animation-delay:0.4s"></span>
-                  <span class="w-0.5 h-3 bg-[#1ED760] eq-bar" style="animation-delay:0.1s"></span>
+                  <span class="w-0.5 h-3 bg-white/90 eq-bar" style="animation-delay:0s"></span>
+                  <span class="w-0.5 h-3.5 bg-white/90 eq-bar" style="animation-delay:0.2s"></span>
+                  <span class="w-0.5 h-2.5 bg-white/90 eq-bar" style="animation-delay:0.4s"></span>
+                  <span class="w-0.5 h-3 bg-white/90 eq-bar" style="animation-delay:0.1s"></span>
                 </div>
-                <button id="btnPause" onclick="toggleAutoPlay(event)" class="px-2 py-0.5 rounded-full bg-black/45 hover:bg-black/65 text-white/90 font-semibold text-xs backdrop-blur-sm">
+                <button id="btnPause" onclick="toggleAutoPlay(event)" class="px-2 py-0.5 rounded-full bg-black/25 hover:bg-black/45 text-white text-xs font-bold">
                   ⏸
                 </button>
               </div>
             </div>
           </div>
 
-          <!-- Dynamic Slide Body -->
+          <!-- Dynamic Slide Body (Boxless Poster Typography) -->
           <div id="slideBody" class="relative z-20 my-auto py-2 flex flex-col justify-center min-h-0"></div>
 
           <!-- Story Footer -->
-          <div class="relative z-20 pt-2 border-t border-white/15 flex items-center justify-between text-xs text-white/80">
-            <span class="font-isb-mid uppercase tracking-wider text-white/90">DESDE 1990 • TEATRO ANCHIETA</span>
-            <span id="slideCounter" class="font-mono font-semibold bg-black/45 px-2 py-0.5 rounded-full">1 / 10</span>
+          <div class="relative z-20 pt-3 border-t border-white/25 flex items-center justify-between text-xs text-white/90">
+            <span class="font-isb-mid uppercase tracking-wider text-sm">TEATRO ANCHIETA • DESDE 1990</span>
+            <span id="slideCounter" class="font-mono font-bold">1 / 10</span>
           </div>
 
           <!-- Tap Zones -->
@@ -176,11 +158,11 @@
 
         <!-- Navigation Controls -->
         <div class="flex items-center justify-center gap-3 mt-3">
-          <button onclick="prevSlide()" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition">
+          <button onclick="prevSlide()" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[var(--card)] border border-[var(--border)] hover:border-amber-400 transition">
             ← Anterior
           </button>
           <span class="text-xs text-[var(--muted-foreground)]">Toque nas bordas ou use ← →</span>
-          <button onclick="nextSlide()" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition">
+          <button onclick="nextSlide()" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[var(--card)] border border-[var(--border)] hover:border-amber-400 transition">
             Próximo →
           </button>
         </div>
@@ -193,7 +175,7 @@
             <h2 class="font-isb-mid text-sm uppercase tracking-wider text-[var(--muted-foreground)]">
               Capítulos da Retrospectiva (10 Cards)
             </h2>
-            <span class="text-xs text-[var(--muted-foreground)]">Clique para pular direto</span>
+            <span class="text-xs text-[var(--muted-foreground)]">Fundos Azul Escuro, Vermelho & Âmbar</span>
           </div>
           <div id="chapterPills" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
         </div>
@@ -202,22 +184,22 @@
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           <div class="p-3.5 rounded-xl bg-[var(--card)] border border-[var(--border)]">
             <div class="text-xs text-[var(--muted-foreground)]">Shows no Ano</div>
-            <div id="kpiShows" class="font-isb-tall text-4xl leading-none mt-1" style="color:#1ED760">39</div>
+            <div id="kpiShows" class="font-isb-tall text-4xl leading-none mt-1 text-amber-400">39</div>
             <div class="text-xs text-[var(--muted-foreground)] mt-1">Março a Novembro</div>
           </div>
           <div class="p-3.5 rounded-xl bg-[var(--card)] border border-[var(--border)]">
             <div class="text-xs text-[var(--muted-foreground)]">Minutos Ouvidos</div>
-            <div id="kpiMinutes" class="font-isb-tall text-4xl leading-none mt-1" style="color:#FBBF24">2.925</div>
+            <div id="kpiMinutes" class="font-isb-tall text-4xl leading-none mt-1 text-rose-400">2.925</div>
             <div class="text-xs text-[var(--muted-foreground)] mt-1">48h45 de som ao vivo</div>
           </div>
           <div class="p-3.5 rounded-xl bg-[var(--card)] border border-[var(--border)]">
             <div class="text-xs text-[var(--muted-foreground)]">Composições</div>
-            <div id="kpiCompositions" class="font-isb-tall text-4xl leading-none mt-1" style="color:#FF5A1F">312</div>
+            <div id="kpiCompositions" class="font-isb-tall text-4xl leading-none mt-1 text-sky-300">312</div>
             <div class="text-xs text-[var(--muted-foreground)] mt-1">obras diferentes</div>
           </div>
           <div class="p-3.5 rounded-xl bg-[var(--card)] border border-[var(--border)]">
             <div class="text-xs text-[var(--muted-foreground)]">Idade Musical</div>
-            <div id="kpiAge" class="font-isb-tall text-4xl leading-none mt-1" style="color:#C084FC">36 ANOS</div>
+            <div id="kpiAge" class="font-isb-tall text-4xl leading-none mt-1 text-amber-300">36 ANOS</div>
             <div class="text-xs text-[var(--muted-foreground)] mt-1">Desde 1990</div>
           </div>
         </div>
@@ -242,112 +224,111 @@
     </div>
 
     <!-- ========================================================= -->
-    <!-- VIEW 2: FULL BENTO PANEL (ALL 12 POINTS AT A GLANCE)      -->
+    <!-- VIEW 2: FULL EDITORIAL PANEL (ALL 12 POINTS)              -->
     <!-- ========================================================= -->
-    <div id="viewBento" class="hidden space-y-4">
-      <!-- Hero Banner ISB Style -->
-      <div class="rounded-3xl p-6 text-white relative overflow-hidden border border-white/15"
-           style="background: linear-gradient(125deg, #050507 0%, #18181B 48%, #7C2D12 88%, #1ED760 140%);">
-        <div class="stage-beam absolute inset-0 pointer-events-none"></div>
-        <div class="wrapped-noise absolute inset-0 opacity-25 pointer-events-none"></div>
+    <div id="viewBento" class="hidden space-y-5">
+      <!-- Hero Banner: Deep Navy -> Crimson -> Amber -->
+      <div class="rounded-3xl p-6 sm:p-8 text-[#FFF8EB] relative overflow-hidden border border-white/15"
+           style="background: linear-gradient(125deg, #091833 0%, #7C192A 55%, #B45309 115%);">
         <div class="relative z-10 flex flex-wrap items-center justify-between gap-6">
           <div class="space-y-2 max-w-2xl">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-wider bg-[#1ED760] text-black">
+            <div class="font-isb-mid text-sm uppercase tracking-widest text-amber-300">
               ● JOGANDO LUZ SOBRE A MÚSICA INSTRUMENTAL BRASILEIRA • 2026
-            </span>
-            <h2 class="font-isb-tall text-4xl sm:text-5xl uppercase leading-[0.95] tracking-wide">
+            </div>
+            <h2 class="font-isb-tall text-4xl sm:text-6xl uppercase leading-[0.92] tracking-wide">
               A TEMPORADA TEVE 39 SHOWS DE MARÇO A NOVEMBRO NO TEATRO ANCHIETA.
             </h2>
-            <p class="text-xs sm:text-sm text-white/80">
-              Lugar favorito para ouvir música: <strong>Teatro Anchieta, no Sesc Consolação</strong> • Compositor mais ouvido: <strong id="bentoHeroComposer">Moacir Santos (Centenário)</strong>.
+            <p class="text-sm text-white/85 pt-1">
+              Lugar favorito: <strong>Teatro Anchieta, no Sesc Consolação</strong> • Compositor mais ouvido: <strong id="bentoHeroComposer">Moacir Santos (Centenário)</strong>.
             </p>
           </div>
-          <div class="grid grid-cols-2 gap-3 shrink-0">
-            <div class="p-3.5 rounded-2xl bg-black/55 backdrop-blur-md border border-white/15 text-center">
-              <div class="font-isb-tall text-4xl text-[#1ED760]" id="bentoShows">39</div>
-              <div class="text-xs text-white/75 font-semibold">Shows no Ano</div>
+          <div class="grid grid-cols-2 gap-x-8 gap-y-4 shrink-0 border-l border-white/20 pl-6">
+            <div>
+              <div class="font-isb-tall text-5xl leading-none text-amber-300" id="bentoShows">39</div>
+              <div class="text-xs text-white/80 font-semibold mt-1">Shows no Ano</div>
             </div>
-            <div class="p-3.5 rounded-2xl bg-black/55 backdrop-blur-md border border-white/15 text-center">
-              <div class="font-isb-tall text-4xl text-[#FBBF24]" id="bentoMinutes">2.925</div>
-              <div class="text-xs text-white/75 font-semibold">Minutos Ouvidos</div>
+            <div>
+              <div class="font-isb-tall text-5xl leading-none text-white" id="bentoMinutes">2.925</div>
+              <div class="text-xs text-white/80 font-semibold mt-1">Minutos Ouvidos</div>
             </div>
-            <div class="p-3.5 rounded-2xl bg-black/55 backdrop-blur-md border border-white/15 text-center">
-              <div class="font-isb-tall text-4xl text-[#FF5A1F]" id="bentoCompositions">312</div>
-              <div class="text-xs text-white/75 font-semibold">Composições Únicas</div>
+            <div>
+              <div class="font-isb-tall text-5xl leading-none text-rose-200" id="bentoCompositions">312</div>
+              <div class="text-xs text-white/80 font-semibold mt-1">Composições Únicas</div>
             </div>
-            <div class="p-3.5 rounded-2xl bg-black/55 backdrop-blur-md border border-white/15 text-center">
-              <div class="font-isb-tall text-4xl text-[#C084FC]" id="bentoAge">36 ANOS</div>
-              <div class="text-xs text-white/75 font-semibold">Idade Musical (1990)</div>
+            <div>
+              <div class="font-isb-tall text-5xl leading-none text-sky-200" id="bentoAge">36 ANOS</div>
+              <div class="text-xs text-white/80 font-semibold mt-1">Idade Musical (1990)</div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Row 1: Primeiro Play + Último Play + Compositor + Lugar Favorito -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-        <div class="p-4 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-1.5">
-          <div class="text-xs font-isb-mid uppercase tracking-wider text-[#1ED760]">▶ Primeiro Play do Ano (03/03)</div>
-          <div id="bentoFirstPlay" class="text-sm font-extrabold">Jazzmin's Big Band | Orfeu (Moacir Santos)</div>
+      <!-- Row 1: Editorial Strip (No heavy inner boxes, clean dividers) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 py-3 border-y border-[var(--border)]">
+        <div class="space-y-1">
+          <div class="font-isb-mid text-sm uppercase tracking-wider text-amber-400">▶ Primeiro Play do Ano (03/03)</div>
+          <div id="bentoFirstPlay" class="text-base font-extrabold">Jazzmin's Big Band | Orfeu (Moacir Santos)</div>
           <div class="text-xs text-[var(--muted-foreground)]">Abertura do Centenário de Moacir Santos</div>
         </div>
-        <div class="p-4 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-1.5">
-          <div class="text-xs font-isb-mid uppercase tracking-wider text-[#EC4899]">⏹ Último Play do Ano (24/11)</div>
-          <div id="bentoLastPlay" class="text-sm font-extrabold">Thamiris Cunha | Jony Cay (Thamiris Cunha)</div>
+        <div class="space-y-1">
+          <div class="font-isb-mid text-sm uppercase tracking-wider text-rose-400">⏹ Último Play do Ano (24/11)</div>
+          <div id="bentoLastPlay" class="text-base font-extrabold">Thamiris Cunha | Jony Cay (Thamiris Cunha)</div>
           <div class="text-xs text-[var(--muted-foreground)]">Encerramento da temporada 2026</div>
         </div>
-        <div class="p-4 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-1.5">
-          <div class="text-xs font-isb-mid uppercase tracking-wider text-[#FBBF24]">🎼 Compositor Mais Ouvido</div>
-          <div id="bentoComposer" class="text-sm font-extrabold">Moacir Santos (1926–2026)</div>
+        <div class="space-y-1">
+          <div class="font-isb-mid text-sm uppercase tracking-wider text-amber-300">🎼 Compositor Mais Ouvido</div>
+          <div id="bentoComposer" class="text-base font-extrabold">Moacir Santos (1926–2026)</div>
           <div class="text-xs text-[var(--muted-foreground)]">5 concertos dedicados ao seu legado</div>
         </div>
-        <div class="p-4 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-1.5">
-          <div class="text-xs font-isb-mid uppercase tracking-wider text-[#38BDF8]">📍 Lugar Favorito</div>
-          <div id="bentoVenue" class="text-sm font-extrabold">Teatro Anchieta, no Sesc Consolação</div>
+        <div class="space-y-1">
+          <div class="font-isb-mid text-sm uppercase tracking-wider text-sky-300">📍 Lugar Favorito</div>
+          <div id="bentoVenue" class="text-base font-extrabold">Teatro Anchieta, no Sesc Consolação</div>
           <div class="text-xs text-[var(--muted-foreground)]">Palco oficial das gravações ao vivo</div>
         </div>
       </div>
 
       <!-- Row 2: Top 5 Songs + Top 5 Genres + Instruments Count -->
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 pt-1">
         <!-- Top 5 Songs -->
-        <div class="md:col-span-4 p-5 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="font-isb-mid text-sm uppercase tracking-wider text-[#1ED760]">🎵 Top 5 Músicas Mais Tocadas</span>
+        <div class="md:col-span-4 space-y-3">
+          <div class="flex items-center justify-between pb-2 border-b border-[var(--border)]">
+            <span class="font-isb-mid text-base uppercase tracking-wider text-amber-400">🎵 Top 5 Músicas Mais Tocadas</span>
             <span class="text-xs text-[var(--muted-foreground)]">2026</span>
           </div>
-          <div id="bentoSongsList" class="space-y-2"></div>
+          <div id="bentoSongsList" class="divide-y divide-[var(--border)]"></div>
         </div>
 
         <!-- Top 5 Genres -->
-        <div class="md:col-span-4 p-5 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="font-isb-mid text-sm uppercase tracking-wider text-[#FF5A1F]">🎚️ Top 5 Gêneros Musicais</span>
+        <div class="md:col-span-4 space-y-3">
+          <div class="flex items-center justify-between pb-2 border-b border-[var(--border)]">
+            <span class="font-isb-mid text-base uppercase tracking-wider text-rose-400">🎚️ Top 5 Gêneros Musicais</span>
             <span class="text-xs text-[var(--muted-foreground)]">% do palco</span>
           </div>
-          <div id="bentoGenresList" class="space-y-3"></div>
+          <div id="bentoGenresList" class="space-y-3.5 pt-1"></div>
         </div>
 
         <!-- Instruments Count -->
-        <div class="md:col-span-4 p-5 rounded-2xl bg-[var(--card)] border border-[var(--border)] space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="font-isb-mid text-sm uppercase tracking-wider text-[#C084FC]">🎺 Instrumentos no Palco</span>
+        <div class="md:col-span-4 space-y-3">
+          <div class="flex items-center justify-between pb-2 border-b border-[var(--border)]">
+            <span class="font-isb-mid text-base uppercase tracking-wider text-sky-300">🎺 Instrumentos no Palco</span>
             <span class="text-xs text-[var(--muted-foreground)]">vezes em cena</span>
           </div>
-          <div id="bentoInstrumentsList" class="space-y-1.5 max-h-72 overflow-y-auto pr-1"></div>
+          <div id="bentoInstrumentsList" class="divide-y divide-[var(--border)] max-h-72 overflow-y-auto pr-1"></div>
         </div>
       </div>
 
       <!-- Row 3: Flashback 2016 -->
-      <div class="p-5 rounded-2xl bg-[var(--card)] border border-[var(--border)] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="p-5 rounded-2xl border border-amber-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-4"
+           style="background: linear-gradient(110deg, rgba(180,83,9,0.22) 0%, rgba(124,25,42,0.18) 100%);">
         <div class="space-y-1.5 max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-xs font-isb-mid uppercase tracking-wider bg-amber-500/15 text-amber-400">
+          <div class="font-isb-mid text-sm uppercase tracking-wider text-amber-300">
             ⏪ FLASHBACK • O QUE ROLOU NO ISB EM 2016 (HÁ 10 ANOS)
           </div>
-          <p id="bentoFlashback" class="text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">
+          <p id="bentoFlashback" class="text-sm text-[var(--foreground)] leading-relaxed">
             Em 2016, o Teatro Anchieta foi laboratório de encontros históricos: o pianista <strong>Benjamim Taubkin</strong> tocou com <strong>Ivan Vilela</strong> em 2016 e voltou ao ISB em 2026, 10 anos depois, com o grupo <strong>Portunhol Selvagem</strong>; além de <strong>Gestos Sonoros</strong> (soundpainting), <strong>Robertinho Silva</strong>, <strong>Projeto Coisa Fina</strong> e <strong>Duofel, Carlos Malta & Robertinho Silva</strong>.
           </p>
         </div>
-        <div class="font-isb-tall text-5xl text-amber-400/90 shrink-0">2016 → 2026</div>
+        <div class="font-isb-tall text-5xl text-amber-300 shrink-0">2016 → 2026</div>
       </div>
     </div>
   </div>
@@ -359,7 +340,7 @@
     <div class="w-full max-w-2xl rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
       <div class="p-4 border-b border-[var(--border)] flex items-center justify-between">
         <div>
-          <h3 class="text-sm font-extrabold">Editar Dados da Retrospectiva ISB 2026 (Local)</h3>
+          <h3 class="text-sm font-extrabold">Editar Dados da Retrospectiva ISB 2026</h3>
           <p class="text-xs text-[var(--muted-foreground)]">Ajuste qualquer número ou lista e veja imediatamente nos Stories e no Painel.</p>
         </div>
         <button onclick="toggleEditModal()" class="px-2.5 py-1 rounded-lg text-xs font-bold border border-[var(--border)]">✕</button>
@@ -418,7 +399,7 @@
 
       <div class="p-4 border-t border-[var(--border)] flex items-center justify-end gap-2">
         <button onclick="toggleEditModal()" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)]">Cancelar</button>
-        <button onclick="saveEditedData()" class="px-4 py-1.5 rounded-lg text-xs font-extrabold text-black" style="background:#1ED760;">
+        <button onclick="saveEditedData()" class="px-4 py-1.5 rounded-lg text-xs font-extrabold text-black bg-amber-400">
           Aplicar Alterações
         </button>
       </div>
@@ -431,12 +412,11 @@
       currentSlide: 0,
       autoPlay: true,
       totalShows: 39,
-      seasonPeriod: 'Março a Novembro de 2026',
       minutesPlayed: 2925,
       compositionsCount: 312,
       musicalAge: '36 anos',
       composer: 'Moacir Santos',
-      composerSub: 'Centenário (1926–2026) • 5 concertos em tributo à sua obra em março',
+      composerSub: 'Centenário (1926–2026) • 5 concertos dedicados à sua obra em março',
       firstPlay: "Jazzmin's Big Band | Orfeu (Moacir Santos)",
       firstPlayDate: '03/03/2026',
       lastPlay: 'Thamiris Cunha | Jony Cay (Thamiris Cunha)',
@@ -444,27 +424,27 @@
       favoriteVenue: 'Teatro Anchieta, no Sesc Consolação',
       flashback2016: "O pianista <strong>Benjamim Taubkin</strong> esteve no ISB com <strong>Ivan Vilela</strong> em 2016 e voltou ao palco em 2026, 10 anos depois, com o grupo <strong>Portunhol Selvagem</strong>. Naquela temporada de 2016 também rolaram <strong>Gestos Sonoros</strong>, <strong>Robertinho Silva</strong>, <strong>Projeto Coisa Fina</strong> e <strong>Duofel, Carlos Malta & Robertinho Silva</strong>.",
       topSongs: [
-        { title: 'Orfeu', artist: "Moacir Santos (por Jazzmin's Big Band)", tag: '1º Play • 4x' },
+        { title: 'Orfeu', artist: "Moacir Santos (Jazzmin's Big Band)", tag: '1º Play • 4x' },
         { title: 'Coisas nº 4 (Nanã)', artist: 'Moacir Santos (Série Centenário)', tag: '5 shows' },
-        { title: 'Coisas nº 1 (Maracatu)', artist: 'Moacir Santos (Sexteto Mestre Negro)', tag: '3 shows' },
+        { title: 'Coisas nº 1 (Maracatu)', artist: 'Moacir Santos (Mestre Negro)', tag: '3 shows' },
         { title: 'Suíte Coisas Supremas', artist: 'Allan Abbadia (Moacir + Coltrane)', tag: 'Estreia' },
         { title: 'Jony Cay', artist: 'Thamiris Cunha', tag: 'Último Play' }
       ],
       genres: [
-        { name: 'Jazz Brasileiro & Contemporâneo', pct: 34, color: '#1ED760' },
-        { name: 'Música Afro-diaspórica & Percussiva', pct: 24, color: '#FF5A1F' },
-        { name: 'Choro Novo & Regional', pct: 18, color: '#FBBF24' },
-        { name: 'Forró, Baião & Raízes Nordestinas', pct: 14, color: '#EC4899' },
-        { name: 'Experimental, Latino & Cênico', pct: 10, color: '#38BDF8' }
+        { name: 'Jazz Brasileiro & Contemporâneo', pct: 34, color: '#FBBF24' },
+        { name: 'Música Afro-diaspórica & Percussiva', pct: 24, color: '#FB7185' },
+        { name: 'Choro Novo & Regional', pct: 18, color: '#93C5FD' },
+        { name: 'Forró, Baião & Raízes Nordestinas', pct: 14, color: '#FDE047' },
+        { name: 'Experimental, Latino & Cênico', pct: 10, color: '#FCA5A5' }
       ],
       instruments: [
         { icon: '🥁', name: 'Bateria', count: 35 },
-        { icon: '🎻', name: 'Contrabaixo (Acústico & Elétrico)', count: 34 },
+        { icon: '🎻', name: 'Contrabaixo', count: 34 },
         { icon: '🎹', name: 'Piano & Teclados', count: 29 },
         { icon: '🪘', name: 'Percussão Brasileira', count: 27 },
-        { icon: '🎷', name: 'Saxofones (Tenor, Alto, Soprano, Barítono)', count: 25 },
-        { icon: '🎸', name: 'Violão (6/7 Cordas) & Guitarra', count: 24 },
-        { icon: '🪈', name: 'Flauta Transversal & Pífano', count: 18 },
+        { icon: '🎷', name: 'Saxofones', count: 25 },
+        { icon: '🎸', name: 'Violão & Guitarra', count: 24 },
+        { icon: '🪈', name: 'Flauta & Pífano', count: 18 },
         { icon: '🎺', name: 'Trompete & Flugelhorn', count: 16 },
         { icon: '📯', name: 'Trombone', count: 14 },
         { icon: '🎶', name: 'Clarineta, Bandolim & Sanfona', count: 13 }
@@ -512,17 +492,77 @@
       ]
     };
 
+    // Poster-inspired backgrounds: ALWAYS Deep Navy Blue, Deep Crimson Red, and Rich Amber, varying SVG drawings
+    const patternSVGs = {
+      // 0: Vertical strings (Ariane / Bruno Migotto poster homage)
+      verticalStrings: `<svg class="w-full h-full opacity-30" viewBox="0 0 360 640" preserveAspectRatio="none">
+        ${Array.from({length: 14}, (_, i) => `<line x1="${18 + i*25}" y1="0" x2="${18 + i*25}" y2="640" stroke="rgba(255,255,255,0.45)" stroke-width="${i % 3 === 0 ? 2 : 1}"/>`).join('')}
+      </svg>`,
+      // 1: Concentric Stage Arcs
+      concentricArcs: `<svg class="w-full h-full opacity-25" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <circle cx="310" cy="110" r="120" fill="none" stroke="white" stroke-width="1.5"/>
+        <circle cx="310" cy="110" r="190" fill="none" stroke="white" stroke-width="1.5"/>
+        <circle cx="310" cy="110" r="260" fill="none" stroke="white" stroke-width="1.5"/>
+        <circle cx="310" cy="110" r="330" fill="none" stroke="white" stroke-width="1"/>
+      </svg>`,
+      // 2: Diagonal Stage Beams
+      stageBeams: `<svg class="w-full h-full opacity-25" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <polygon points="40,0 160,0 320,640 130,640" fill="rgba(255,255,255,0.22)"/>
+        <polygon points="210,0 280,0 360,420 360,640" fill="rgba(255,255,255,0.12)"/>
+      </svg>`,
+      // 3: Architectural Outline ISB Stems (Cornucópia / Luan Sodré poster homage)
+      outlineStems: `<svg class="w-full h-full opacity-20" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <rect x="24" y="-10" width="38" height="260" fill="none" stroke="white" stroke-width="1.5"/>
+        <rect x="78" y="-10" width="38" height="310" fill="none" stroke="white" stroke-width="1.5"/>
+        <rect x="132" y="-10" width="38" height="220" fill="none" stroke="white" stroke-width="1.5"/>
+        <rect x="186" y="-10" width="38" height="280" fill="none" stroke="white" stroke-width="1.5"/>
+        <rect x="240" y="-10" width="38" height="240" fill="none" stroke="white" stroke-width="1.5"/>
+        <rect x="294" y="-10" width="38" height="295" fill="none" stroke="white" stroke-width="1.5"/>
+      </svg>`,
+      // 4: Soundwave Horizon
+      soundWaves: `<svg class="w-full h-full opacity-25" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <path d="M0,470 Q90,410 180,470 T360,470" fill="none" stroke="white" stroke-width="2"/>
+        <path d="M0,505 Q90,445 180,505 T360,505" fill="none" stroke="white" stroke-width="1.5"/>
+        <path d="M0,540 Q90,480 180,540 T360,540" fill="none" stroke="white" stroke-width="1"/>
+        <path d="M0,575 Q90,515 180,575 T360,575" fill="none" stroke="white" stroke-width="1"/>
+      </svg>`,
+      // 5: Asymmetric Geometric Blocks
+      geoBlocks: `<svg class="w-full h-full opacity-20" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <rect x="-20" y="390" width="240" height="270" fill="rgba(255,255,255,0.18)"/>
+        <rect x="190" y="30" width="200" height="200" fill="none" stroke="white" stroke-width="1.5"/>
+      </svg>`,
+      // 6: Rhythmic Piano Keys / Bars
+      rhythmBars: `<svg class="w-full h-full opacity-20" viewBox="0 0 360 640" preserveAspectRatio="none">
+        ${Array.from({length: 9}, (_, i) => `<rect x="${20 + i*38}" y="${360 + (i%3)*45}" width="16" height="300" fill="rgba(255,255,255,0.28)"/>`).join('')}
+      </svg>`,
+      // 7: Spotlight Halo
+      halo: `<svg class="w-full h-full opacity-25" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <circle cx="180" cy="300" r="150" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <circle cx="180" cy="300" r="220" fill="none" stroke="white" stroke-width="1"/>
+      </svg>`,
+      // 8: Diagonal Stripes (Flashback)
+      diagStripes: `<svg class="w-full h-full opacity-20" viewBox="0 0 360 640" preserveAspectRatio="none">
+        ${Array.from({length: 10}, (_, i) => `<line x1="${-120 + i*65}" y1="640" x2="${120 + i*65}" y2="0" stroke="white" stroke-width="1.5"/>`).join('')}
+      </svg>`,
+      // 9: Grid Frame
+      posterGrid: `<svg class="w-full h-full opacity-20" viewBox="0 0 360 640" preserveAspectRatio="none">
+        <line x1="180" y1="0" x2="180" y2="640" stroke="white" stroke-width="1"/>
+        <line x1="0" y1="320" x2="360" y2="320" stroke="white" stroke-width="1"/>
+        <rect x="20" y="80" width="320" height="480" fill="none" stroke="white" stroke-width="1"/>
+      </svg>`
+    };
+
     const slidesMeta = [
-      { title: 'Quantos Shows?', subtitle: '39 shows (Março a Novembro)', bg: 'radial-gradient(circle at 20% 15%, #1ED760 0%, #064E3B 40%, #09090B 95%)', orb1: '#1ED760', orb2: '#FBBF24' },
-      { title: 'Minutos & Composições', subtitle: '2.925 min • 312 obras', bg: 'radial-gradient(circle at 80% 20%, #F59E0B 0%, #7C2D12 48%, #09090B 95%)', orb1: '#FBBF24', orb2: '#FF5A1F' },
-      { title: '1º & Último Play', subtitle: 'Orfeu → Jony Cay', bg: 'radial-gradient(circle at 20% 20%, #EC4899 0%, #581C87 52%, #09090B 95%)', orb1: '#1ED760', orb2: '#EC4899' },
-      { title: 'Compositor Mais Ouvido', subtitle: 'Moacir Santos (Centenário)', bg: 'radial-gradient(circle at 75% 18%, #D97706 0%, #451A03 52%, #09090B 95%)', orb1: '#FDE047', orb2: '#EA580C' },
-      { title: 'Top 5 Músicas', subtitle: 'As mais tocadas de 2026', bg: 'radial-gradient(circle at 25% 75%, #10B981 0%, #1E1B4B 52%, #09090B 95%)', orb1: '#1ED760', orb2: '#38BDF8' },
-      { title: 'Top 5 Gêneros', subtitle: 'Diversidade sonora', bg: 'radial-gradient(circle at 75% 22%, #FF5A1F 0%, #4C1D95 52%, #09090B 95%)', orb1: '#38BDF8', orb2: '#FF5A1F' },
-      { title: 'Instrumentos no Palco', subtitle: 'Quantas vezes passaram', bg: 'radial-gradient(circle at 20% 80%, #8B5CF6 0%, #1E3A8A 52%, #09090B 95%)', orb1: '#1ED760', orb2: '#A855F7' },
-      { title: 'Idade Musical & Lugar', subtitle: '36 anos • Teatro Anchieta', bg: 'radial-gradient(circle at 80% 75%, #14B8A6 0%, #134E4A 50%, #09090B 95%)', orb1: '#2DD4BF', orb2: '#FBBF24' },
-      { title: 'Flashback 2016', subtitle: 'O que rolou há 10 anos', bg: 'radial-gradient(circle at 50% 20%, #B45309 0%, #27272A 55%, #09090B 95%)', orb1: '#F59E0B', orb2: '#F43F5E' },
-      { title: 'Card Resumo Oficial', subtitle: 'Wrapped ISB 2026', bg: 'linear-gradient(145deg, #09090B 0%, #1E1B4B 48%, #064E3B 100%)', orb1: '#1ED760', orb2: '#FF5A1F' }
+      { title: 'Quantos Shows?', subtitle: '39 shows (Março a Novembro)', bg: 'linear-gradient(155deg, #07142B 0%, #0E2954 100%)', pattern: 'verticalStrings', accent: '#FBBF24' },
+      { title: 'Minutos & Composições', subtitle: '2.925 min • 312 obras', bg: 'linear-gradient(155deg, #5C0F1C 0%, #8E1B2E 100%)', pattern: 'concentricArcs', accent: '#FDE68A' },
+      { title: '1º & Último Play', subtitle: 'Orfeu → Jony Cay', bg: 'linear-gradient(155deg, #78350F 0%, #B45309 100%)', pattern: 'stageBeams', accent: '#FFF8EB' },
+      { title: 'Compositor Mais Ouvido', subtitle: 'Moacir Santos (Centenário)', bg: 'linear-gradient(155deg, #091B38 0%, #163A70 100%)', pattern: 'outlineStems', accent: '#FBBF24' },
+      { title: 'Top 5 Músicas', subtitle: 'As mais tocadas de 2026', bg: 'linear-gradient(155deg, #6B1120 0%, #A31D33 100%)', pattern: 'soundWaves', accent: '#FDE047' },
+      { title: 'Top 5 Gêneros', subtitle: 'Diversidade sonora', bg: 'linear-gradient(155deg, #85410B 0%, #C26012 100%)', pattern: 'geoBlocks', accent: '#FFF8EB' },
+      { title: 'Instrumentos no Palco', subtitle: 'Quantas vezes passaram', bg: 'linear-gradient(155deg, #081730 0%, #13315C 100%)', pattern: 'rhythmBars', accent: '#FBBF24' },
+      { title: 'Idade Musical & Lugar', subtitle: '36 anos • Teatro Anchieta', bg: 'linear-gradient(155deg, #540D19 0%, #8B192B 100%)', pattern: 'halo', accent: '#FDE68A' },
+      { title: 'Flashback 2016', subtitle: 'Benjamim Taubkin & 10 anos atrás', bg: 'linear-gradient(155deg, #6D3109 0%, #A6520B 100%)', pattern: 'diagStripes', accent: '#FFF8EB' },
+      { title: 'Card Resumo Oficial', subtitle: 'Wrapped ISB 2026', bg: 'linear-gradient(155deg, #091833 0%, #7C192A 60%, #B45309 115%)', pattern: 'posterGrid', accent: '#FBBF24' }
     ];
 
     let slideTimer = null;
@@ -532,12 +572,11 @@
       const meta = slidesMeta[idx];
       const card = document.getElementById('storyCard');
       card.style.background = meta.bg;
-      document.getElementById('bgOrb1').style.background = meta.orb1;
-      document.getElementById('bgOrb2').style.background = meta.orb2;
+      document.getElementById('posterPattern').innerHTML = patternSVGs[meta.pattern] || '';
       document.getElementById('slideCounter').textContent = `${idx + 1} / ${slidesMeta.length}`;
 
       document.getElementById('progressContainer').innerHTML = slidesMeta.map((_, i) => {
-        const fill = i < idx ? 'w-full bg-white' : (i === idx ? 'w-full bg-[#1ED760]' : 'w-0 bg-white/40');
+        const fill = i < idx ? 'w-full bg-white' : (i === idx ? 'w-full bg-amber-300' : 'w-0 bg-white/40');
         return `<div onclick="goToSlide(${i}); event.stopPropagation();" class="h-1 rounded-full bg-white/25 overflow-hidden cursor-pointer">
                   <div class="h-full ${fill} transition-all duration-300"></div>
                 </div>`;
@@ -550,100 +589,96 @@
 
       if (idx === 0) {
         html = `
-          <div class="anim-slide space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-black/45 text-[#1ED760] border border-[#1ED760]/40">
+          <div class="anim-slide space-y-5">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               QUANTOS SHOWS NO ANO?
-            </span>
-            <div>
-              <div class="font-isb-tall text-[84px] leading-[0.85] text-white">${state.totalShows} SHOWS</div>
-              <div class="font-isb-mid text-xl uppercase text-[#1ED760] mt-1">DE MARÇO A NOVEMBRO DE 2026</div>
             </div>
-            <p class="text-xs text-white/90 leading-relaxed bg-black/40 p-3.5 rounded-xl border border-white/15">
-              JOGANDO LUZ SOBRE A MÚSICA INSTRUMENTAL BRASILEIRA: foram 39 noites de gravações ao vivo no palco do <strong>${state.favoriteVenue}</strong>.
-            </p>
+            <div>
+              <div class="font-isb-tall text-[92px] leading-[0.82] tracking-tight">${state.totalShows} SHOWS</div>
+              <div class="font-isb-mid text-2xl uppercase mt-2" style="color:${meta.accent}">
+                DE MARÇO A NOVEMBRO DE 2026
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/25">
+              <p class="text-base leading-snug font-medium text-white/95">
+                Jogando luz sobre a música instrumental brasileira ao vivo no palco do <strong>${state.favoriteVenue}</strong>.
+              </p>
+            </div>
           </div>
         `;
       } else if (idx === 1) {
         html = `
-          <div class="anim-slide space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-amber-400 text-black">
+          <div class="anim-slide space-y-6">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               MINUTOS OUVIDOS & REPERTÓRIO
-            </span>
-            <div class="space-y-3">
-              <div class="p-3.5 rounded-2xl bg-black/45 border border-white/15">
-                <div class="text-xs uppercase font-bold text-amber-300">Minutos de música ao vivo</div>
-                <div class="font-isb-tall text-6xl leading-none mt-1">${state.minutesPlayed.toLocaleString('pt-BR')} MIN</div>
-                <div class="text-xs text-white/75 mt-1">Equivalente a ${(state.minutesPlayed / 60).toFixed(1).replace('.', ',')} horas ininterruptas no palco</div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-isb-tall text-7xl leading-[0.86]">${state.minutesPlayed.toLocaleString('pt-BR')} MIN</div>
+              <div class="text-base text-white/90 font-medium">
+                ${(state.minutesPlayed / 60).toFixed(1).replace('.', ',')} horas de música ao vivo
               </div>
-              <div class="p-3.5 rounded-2xl bg-black/45 border border-white/15">
-                <div class="text-xs uppercase font-bold text-[#1ED760]">Composições diferentes tocadas</div>
-                <div class="font-isb-tall text-6xl leading-none mt-1">${state.compositionsCount} OBRAS</div>
-                <div class="text-xs text-white/75 mt-1">Entre clássicos históricos, estreias e arranjos inéditos</div>
+            </div>
+            <div class="pt-4 border-t border-white/25 space-y-1">
+              <div class="font-isb-tall text-7xl leading-[0.86]" style="color:${meta.accent}">${state.compositionsCount} OBRAS</div>
+              <div class="text-base text-white/90 font-medium">
+                Composições diferentes tocadas na temporada
               </div>
             </div>
           </div>
         `;
       } else if (idx === 2) {
         html = `
-          <div class="anim-slide space-y-3.5">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-pink-400 text-black">
+          <div class="anim-slide space-y-6">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               ABERTURA & ENCERRAMENTO
-            </span>
-            <h2 class="font-isb-tall text-4xl uppercase leading-none">DO PRIMEIRO AO ÚLTIMO PLAY DE 2026</h2>
-            <div class="p-3.5 rounded-2xl bg-black/45 border border-[#1ED760]/45 space-y-1">
-              <div class="flex items-center justify-between text-xs font-bold text-[#1ED760]">
-                <span>▶ PRIMEIRO PLAY DO ANO</span>
-                <span class="font-mono">${state.firstPlayDate}</span>
-              </div>
-              <div class="text-sm font-black">${state.firstPlay}</div>
             </div>
-            <div class="p-3.5 rounded-2xl bg-black/45 border border-pink-400/45 space-y-1">
-              <div class="flex items-center justify-between text-xs font-bold text-pink-300">
-                <span>⏹ ÚLTIMO PLAY DO ANO</span>
-                <span class="font-mono">${state.lastPlayDate}</span>
-              </div>
-              <div class="text-sm font-black">${state.lastPlay}</div>
+            <div class="space-y-1.5">
+              <div class="font-isb-mid text-sm uppercase tracking-wider text-white/75">▶ PRIMEIRO PLAY DO ANO • ${state.firstPlayDate}</div>
+              <div class="font-isb-tall text-4xl uppercase leading-[0.95]">${state.firstPlay}</div>
+            </div>
+            <div class="pt-4 border-t border-white/25 space-y-1.5">
+              <div class="font-isb-mid text-sm uppercase tracking-wider text-white/75">⏹ ÚLTIMO PLAY DO ANO • ${state.lastPlayDate}</div>
+              <div class="font-isb-tall text-4xl uppercase leading-[0.95]">${state.lastPlay}</div>
             </div>
           </div>
         `;
       } else if (idx === 3) {
         html = `
           <div class="anim-slide space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-amber-400 text-black">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               COMPOSITOR MAIS OUVIDO
-            </span>
-            <div>
-              <div class="text-xs uppercase tracking-widest text-amber-200 font-bold">CENTENÁRIO • 1926 — 2026</div>
-              <h2 class="font-isb-tall text-6xl uppercase leading-[0.88] mt-1">${state.composer}</h2>
             </div>
-            <p class="text-xs text-white/90 leading-relaxed">${state.composerSub}</p>
-            <div class="space-y-1.5 text-xs">
-              <div class="px-3 py-1.5 rounded-lg bg-black/45 border border-white/15 flex justify-between"><span>Jazzmin's Big Band</span><span class="text-amber-300">03/03</span></div>
-              <div class="px-3 py-1.5 rounded-lg bg-black/45 border border-white/15 flex justify-between"><span>Alexandre Vianna Trio</span><span class="text-amber-300">10/03</span></div>
-              <div class="px-3 py-1.5 rounded-lg bg-black/45 border border-white/15 flex justify-between"><span>Sexteto Mestre Negro</span><span class="text-amber-300">17/03</span></div>
-              <div class="px-3 py-1.5 rounded-lg bg-black/45 border border-white/15 flex justify-between"><span>Andrea Ernest Dias 4teto</span><span class="text-amber-300">24/03</span></div>
-              <div class="px-3 py-1.5 rounded-lg bg-black/45 border border-white/15 flex justify-between"><span>Allan Abbadia (Coisas Supremas)</span><span class="text-amber-300">31/03</span></div>
+            <div>
+              <div class="font-isb-tall text-7xl uppercase leading-[0.84]">${state.composer}</div>
+              <div class="text-sm uppercase tracking-wider font-bold text-white/80 mt-2">CENTENÁRIO • 1926 — 2026</div>
+            </div>
+            <p class="text-sm text-white/90 leading-snug">${state.composerSub}</p>
+            <div class="pt-2 border-t border-white/25 divide-y divide-white/15 text-sm font-semibold">
+              <div class="py-1.5 flex justify-between"><span>Jazzmin's Big Band</span><span class="font-mono text-amber-300">03/03</span></div>
+              <div class="py-1.5 flex justify-between"><span>Alexandre Vianna Trio</span><span class="font-mono text-amber-300">10/03</span></div>
+              <div class="py-1.5 flex justify-between"><span>Sexteto Mestre Negro</span><span class="font-mono text-amber-300">17/03</span></div>
+              <div class="py-1.5 flex justify-between"><span>Andrea Ernest Dias 4teto</span><span class="font-mono text-amber-300">24/03</span></div>
+              <div class="py-1.5 flex justify-between"><span>Allan Abbadia (Coisas Supremas)</span><span class="font-mono text-amber-300">31/03</span></div>
             </div>
           </div>
         `;
       } else if (idx === 4) {
         html = `
-          <div class="anim-slide space-y-3">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-[#1ED760] text-black">
+          <div class="anim-slide space-y-4">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               TOP 5 MÚSICAS MAIS TOCADAS
-            </span>
-            <h2 class="font-isb-tall text-4xl uppercase leading-none">AS QUE MAIS ECOARAM NO TEATRO</h2>
-            <div class="space-y-2">
+            </div>
+            <div class="divide-y divide-white/20">
               ${state.topSongs.slice(0, 5).map((s, i) => `
-                <div class="p-2.5 rounded-xl bg-black/45 border border-white/15 flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-2.5 min-w-0">
-                    <span class="font-isb-tall text-2xl text-[#1ED760] w-5 shrink-0 text-center">${i + 1}</span>
+                <div class="py-2.5 flex items-baseline justify-between gap-3">
+                  <div class="flex items-baseline gap-3 min-w-0">
+                    <span class="font-isb-tall text-3xl leading-none shrink-0" style="color:${meta.accent}">${i + 1}</span>
                     <div class="min-w-0">
-                      <div class="text-xs font-extrabold truncate">${s.title}</div>
-                      <div class="text-[11px] text-white/70 truncate">${s.artist}</div>
+                      <div class="text-base font-extrabold leading-tight truncate">${s.title}</div>
+                      <div class="text-sm text-white/80 truncate">${s.artist}</div>
                     </div>
                   </div>
-                  <span class="text-[11px] font-mono text-amber-300 shrink-0">${s.tag}</span>
+                  <span class="text-xs font-mono font-bold text-white/85 shrink-0">${s.tag}</span>
                 </div>
               `).join('')}
             </div>
@@ -652,24 +687,24 @@
       } else if (idx === 5) {
         const maxPct = Math.max(...state.genres.map(g => g.pct), 1);
         html = `
-          <div class="anim-slide space-y-3.5">
+          <div class="anim-slide space-y-4">
             <div>
-              <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-white text-black">
+              <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
                 TOP 5 GÊNEROS MUSICAIS
-              </span>
-              <h2 class="font-isb-tall text-4xl uppercase leading-none mt-2">OS RITMOS DE 2026</h2>
+              </div>
+              <h2 class="font-isb-tall text-4xl uppercase leading-none mt-1">OS RITMOS DE 2026</h2>
             </div>
-            <div class="space-y-2.5">
+            <div class="space-y-3.5">
               ${state.genres.slice(0, 5).map((g, i) => {
                 const width = Math.max(18, Math.round((g.pct / maxPct) * 100));
                 return `
                   <div class="space-y-1">
-                    <div class="flex items-center justify-between text-xs">
-                      <span class="font-extrabold truncate pr-2">#${i + 1} ${g.name}</span>
+                    <div class="flex items-baseline justify-between text-sm">
+                      <span class="font-extrabold truncate pr-2">${i + 1}. ${g.name}</span>
                       <span class="font-mono font-bold">${g.pct}%</span>
                     </div>
-                    <div class="h-3 w-full rounded-full bg-black/45 overflow-hidden p-0.5">
-                      <div class="h-full rounded-full" style="width:${width}%; background:${g.color};"></div>
+                    <div class="h-2.5 w-full rounded-full bg-black/25 overflow-hidden">
+                      <div class="h-full rounded-full bg-white" style="width:${width}%;"></div>
                     </div>
                   </div>
                 `;
@@ -682,21 +717,22 @@
         html = `
           <div class="anim-slide space-y-2.5">
             <div>
-              <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-[#1ED760] text-black">
+              <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
                 INSTRUMENTOS NO PALCO
-              </span>
-              <h2 class="font-isb-tall text-3xl uppercase leading-none mt-1">QUANTAS VEZES CADA UM SUBIU</h2>
+              </div>
+              <h2 class="font-isb-tall text-3xl uppercase leading-none">QUANTAS VEZES CADA UM SUBIU</h2>
             </div>
-            <div class="space-y-1.5">
+            <div class="divide-y divide-white/15">
               ${state.instruments.slice(0, 10).map((inst, i) => {
-                const w = Math.max(15, Math.round((inst.count / maxCount) * 100));
+                const w = Math.max(12, Math.round((inst.count / maxCount) * 100));
                 return `
-                  <div class="px-2.5 py-1.5 rounded-lg bg-black/45 border border-white/10 relative overflow-hidden">
-                    <div class="absolute inset-y-0 left-0 opacity-25 pointer-events-none"
-                         style="width:${w}%; background: linear-gradient(90deg, #1ED760, #38BDF8);"></div>
-                    <div class="relative z-10 flex items-center justify-between text-xs">
-                      <span class="truncate font-bold pr-2"><strong class="font-mono text-[#1ED760] mr-1">${i + 1}</strong> ${inst.icon} ${inst.name}</span>
-                      <span class="font-mono font-bold text-white shrink-0">${inst.count}x</span>
+                  <div class="py-1.5 relative">
+                    <div class="flex items-center justify-between text-sm">
+                      <span class="truncate font-bold pr-2"><span class="font-mono text-amber-300 mr-1.5">${String(i + 1).padStart(2, '0')}</span>${inst.icon} ${inst.name}</span>
+                      <span class="font-mono font-extrabold shrink-0">${inst.count}x</span>
+                    </div>
+                    <div class="h-0.5 mt-1 bg-white/20 rounded-full overflow-hidden">
+                      <div class="h-full bg-amber-300" style="width:${w}%"></div>
                     </div>
                   </div>
                 `;
@@ -706,69 +742,70 @@
         `;
       } else if (idx === 7) {
         html = `
-          <div class="anim-slide space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-teal-300 text-black">
+          <div class="anim-slide space-y-6">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               IDADE MUSICAL & LUGAR FAVORITO
-            </span>
-            <div class="p-4 rounded-2xl bg-black/45 border border-white/15">
-              <div class="text-xs uppercase font-bold text-teal-300">Idade Musical do ISB</div>
-              <div class="font-isb-tall text-6xl leading-none mt-1">${state.musicalAge.toUpperCase()}</div>
-              <p class="text-xs text-white/80 mt-1.5">Desde 1990 conectando mestres históricos, big bands e a nova cena brasileira.</p>
             </div>
-            <div class="p-4 rounded-2xl bg-black/45 border border-white/15">
-              <div class="text-xs uppercase font-bold text-amber-300">📍 Lugar favorito para ouvir música</div>
-              <div class="font-isb-mid text-xl uppercase mt-1 leading-tight">${state.favoriteVenue}</div>
-              <p class="text-xs text-white/75 mt-1">Nossa casa oficial das terças-feiras instrumentais em São Paulo.</p>
+            <div>
+              <div class="text-sm uppercase font-bold text-white/75">Idade Musical do ISB</div>
+              <div class="font-isb-tall text-7xl leading-[0.86] mt-1">${state.musicalAge.toUpperCase()}</div>
+              <p class="text-sm text-white/85 mt-1.5">Desde 1990 conectando gerações da música instrumental.</p>
+            </div>
+            <div class="pt-4 border-t border-white/25">
+              <div class="text-sm uppercase font-bold text-white/75">📍 Lugar favorito para ouvir música</div>
+              <div class="font-isb-tall text-4xl uppercase mt-1 leading-[0.95]" style="color:${meta.accent}">${state.favoriteVenue}</div>
             </div>
           </div>
         `;
       } else if (idx === 8) {
         html = `
           <div class="anim-slide space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-isb-mid uppercase tracking-widest bg-amber-400 text-black">
+            <div class="font-isb-mid text-base uppercase tracking-widest" style="color:${meta.accent}">
               ⏪ FLASHBACK • 10 ANOS ATRÁS
-            </span>
-            <div>
-              <div class="font-isb-tall text-6xl leading-none text-amber-300">ISB EM 2016</div>
-              <div class="text-xs uppercase tracking-wider text-white/75 font-bold mt-1">O que rolou no Teatro Anchieta naquela temporada</div>
             </div>
-            <p class="text-xs text-white/90 leading-relaxed bg-black/45 p-3.5 rounded-2xl border border-white/15">
-              ${state.flashback2016}
-            </p>
-            <div class="grid grid-cols-2 gap-2 text-xs">
-              <div class="col-span-2 p-2.5 rounded-xl bg-black/45 border border-amber-400/35"><strong>🎹 Benjamim Taubkin: 2016 → 2026</strong><br/><span class="text-white/80">Com Ivan Vilela (2016) • Volta com Portunhol Selvagem (2026)</span></div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/10"><strong>Gestos Sonoros</strong><br/><span class="text-white/70">Soundpainting (Fev/16)</span></div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/10"><strong>Projeto Coisa Fina</strong><br/><span class="text-white/70">Moacir & Jacob (Dez/16)</span></div>
+            <div>
+              <div class="font-isb-tall text-7xl leading-[0.84]">ISB EM 2016</div>
+              <div class="text-sm font-bold text-white/85 mt-1">O que rolou no Teatro Anchieta há 10 anos</div>
+            </div>
+            <div class="pt-3 border-t border-white/25 space-y-3 text-sm leading-snug">
+              <p>
+                <strong>🎹 Benjamim Taubkin:</strong> esteve no ISB com <strong>Ivan Vilela</strong> em 2016 e voltou em 2026, 10 anos depois, com o grupo <strong>Portunhol Selvagem</strong>.
+              </p>
+              <p class="text-white/85">
+                Em 2016 também passaram pelo palco <strong>Gestos Sonoros</strong> (soundpainting), <strong>Robertinho Silva</strong>, <strong>Projeto Coisa Fina</strong> e <strong>Duofel, Carlos Malta & Robertinho Silva</strong>.
+              </p>
             </div>
           </div>
         `;
       } else if (idx === 9) {
         html = `
-          <div class="anim-slide space-y-2.5">
-            <div class="p-4 rounded-2xl bg-black/60 border border-white/20 space-y-2.5 shadow-xl">
-              <div class="flex items-center justify-between border-b border-white/15 pb-2">
-                <div>
-                  <div class="font-isb-mid text-sm text-[#1ED760] tracking-wider">INSTRUMENTAL SESC BRASIL</div>
-                  <div class="font-isb-tall text-3xl leading-none">WRAPPED 2026</div>
-                </div>
-                <div class="text-right font-mono text-xs text-white/80">
-                  <div>${state.totalShows} SHOWS</div>
-                  <div>${state.minutesPlayed.toLocaleString('pt-BR')} MIN</div>
-                </div>
+          <div class="anim-slide space-y-4">
+            <div class="border-b border-white/25 pb-2.5 flex items-end justify-between">
+              <div>
+                <div class="font-isb-mid text-sm tracking-widest" style="color:${meta.accent}">INSTRUMENTAL SESC BRASIL</div>
+                <div class="font-isb-tall text-5xl leading-none">WRAPPED 2026</div>
               </div>
-              <div class="grid grid-cols-2 gap-2 text-xs">
-                <div><span class="text-white/60">Compositor #1:</span><br/><strong>${state.composer}</strong></div>
-                <div><span class="text-white/60">Idade Musical:</span><br/><strong>${state.musicalAge} (1990)</strong></div>
-                <div><span class="text-white/60">1º Play:</span><br/><strong class="text-[#1ED760]">Orfeu (Jazzmin's)</strong></div>
-                <div><span class="text-white/60">Último Play:</span><br/><strong class="text-pink-300">Jony Cay (Thamiris)</strong></div>
-              </div>
-              <div class="pt-2 border-t border-white/15 text-xs">
-                <span class="text-white/60">Lugar Favorito:</span> <strong>${state.favoriteVenue}</strong>
+              <div class="text-right font-mono text-sm font-bold">
+                <div>${state.totalShows} SHOWS</div>
+                <div>${state.minutesPlayed.toLocaleString('pt-BR')} MIN</div>
               </div>
             </div>
-            <p class="text-center font-isb-mid uppercase tracking-wider text-sm text-white/85">
+
+            <div class="grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
+              <div><span class="text-white/70 text-xs uppercase font-bold">Compositor #1</span><div class="font-extrabold">${state.composer}</div></div>
+              <div><span class="text-white/70 text-xs uppercase font-bold">Idade Musical</span><div class="font-extrabold">${state.musicalAge} (1990)</div></div>
+              <div><span class="text-white/70 text-xs uppercase font-bold">1º Play</span><div class="font-extrabold text-amber-300">Orfeu (Jazzmin's)</div></div>
+              <div><span class="text-white/70 text-xs uppercase font-bold">Último Play</span><div class="font-extrabold text-rose-200">Jony Cay (Thamiris)</div></div>
+            </div>
+
+            <div class="pt-3 border-t border-white/25 text-sm">
+              <span class="text-white/70 text-xs uppercase font-bold">Lugar Favorito</span>
+              <div class="font-extrabold">${state.favoriteVenue}</div>
+            </div>
+
+            <div class="pt-2 font-isb-mid uppercase tracking-wider text-base" style="color:${meta.accent}">
               Que venham muitos anos de ode aos instrumentos!
-            </p>
+            </div>
           </div>
         `;
       }
@@ -783,11 +820,11 @@
           <button onclick="goToSlide(${i})"
                   class="text-left p-2 rounded-xl border transition-all flex items-center gap-2.5 ${
                     active
-                      ? 'border-[#1ED760] bg-[var(--background)] shadow-sm'
+                      ? 'border-amber-400 bg-[var(--background)] shadow-sm'
                       : 'border-[var(--border)] hover:border-[var(--muted-foreground)] opacity-85 hover:opacity-100'
                   }">
             <span class="w-6 h-6 rounded-full font-isb-mid text-sm flex items-center justify-center shrink-0"
-                  style="background:${active ? '#1ED760' : 'var(--border)'}; color:${active ? '#000' : 'var(--foreground)'}">
+                  style="background:${active ? '#FBBF24' : 'var(--border)'}; color:${active ? '#000' : 'var(--foreground)'}">
               ${i + 1}
             </span>
             <div class="min-w-0">
@@ -817,15 +854,15 @@
       document.getElementById('bentoFlashback').innerHTML = state.flashback2016;
 
       document.getElementById('bentoSongsList').innerHTML = state.topSongs.slice(0, 5).map((s, i) => `
-        <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)] flex items-center justify-between gap-2">
-          <div class="flex items-center gap-2.5 min-w-0">
-            <span class="font-isb-tall text-2xl text-[#1ED760] w-5 text-center shrink-0">${i + 1}</span>
+        <div class="py-2.5 flex items-baseline justify-between gap-2">
+          <div class="flex items-baseline gap-3 min-w-0">
+            <span class="font-isb-tall text-3xl text-amber-400 w-5 text-center shrink-0">${i + 1}</span>
             <div class="min-w-0">
-              <div class="text-xs font-extrabold truncate">${s.title}</div>
-              <div class="text-[11px] text-[var(--muted-foreground)] truncate">${s.artist}</div>
+              <div class="text-sm font-extrabold truncate">${s.title}</div>
+              <div class="text-xs text-[var(--muted-foreground)] truncate">${s.artist}</div>
             </div>
           </div>
-          <span class="text-[11px] font-mono text-amber-400 shrink-0">${s.tag}</span>
+          <span class="text-xs font-mono text-amber-300 shrink-0">${s.tag}</span>
         </div>
       `).join('');
 
@@ -834,39 +871,31 @@
         const w = Math.max(15, Math.round((g.pct / maxPct) * 100));
         return `
           <div class="space-y-1">
-            <div class="flex items-center justify-between text-xs">
-              <span class="font-bold truncate pr-2"><span class="font-mono text-[var(--muted-foreground)]">#${i + 1}</span> ${g.name}</span>
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-bold truncate pr-2"><span class="font-mono text-[var(--muted-foreground)] mr-1">${i + 1}.</span>${g.name}</span>
               <span class="font-mono font-bold">${g.pct}%</span>
             </div>
-            <div class="h-2.5 w-full rounded-full bg-[var(--background)] overflow-hidden">
+            <div class="h-2 w-full rounded-full bg-white/10 overflow-hidden">
               <div class="h-full rounded-full" style="width:${w}%; background:${g.color};"></div>
             </div>
           </div>
         `;
       }).join('');
 
-      const maxInst = Math.max(...state.instruments.map(x => x.count), 1);
-      document.getElementById('bentoInstrumentsList').innerHTML = state.instruments.map((inst, i) => {
-        const w = Math.max(12, Math.round((inst.count / maxInst) * 100));
-        return `
-          <div class="px-2.5 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] relative overflow-hidden">
-            <div class="absolute inset-y-0 left-0 opacity-15 pointer-events-none"
-                 style="width:${w}%; background:#A855F7;"></div>
-            <div class="relative z-10 flex items-center justify-between text-xs">
-              <span class="truncate font-semibold pr-2"><strong class="font-mono text-[var(--muted-foreground)] mr-1">${String(i + 1).padStart(2, '0')}</strong> ${inst.icon} ${inst.name}</span>
-              <span class="font-mono font-bold text-[var(--muted-foreground)] shrink-0">${inst.count}x</span>
-            </div>
-          </div>
-        `;
-      }).join('');
+      document.getElementById('bentoInstrumentsList').innerHTML = state.instruments.map((inst, i) => `
+        <div class="py-2 flex items-center justify-between text-sm">
+          <span class="truncate font-semibold pr-2"><span class="font-mono text-[var(--muted-foreground)] mr-2">${String(i + 1).padStart(2, '0')}</span>${inst.icon} ${inst.name}</span>
+          <span class="font-mono font-bold text-amber-300 shrink-0">${inst.count}x</span>
+        </div>
+      `).join('');
     }
 
     function filterShows(tag) {
       document.querySelectorAll('#showFilterBtns button').forEach(btn => {
         const isAct = btn.dataset.filter === tag;
-        btn.style.background = isAct ? '#1ED760' : 'transparent';
+        btn.style.background = isAct ? '#FBBF24' : 'transparent';
         btn.style.color = isAct ? '#09090B' : 'var(--foreground)';
-        btn.style.borderColor = isAct ? '#1ED760' : 'var(--border)';
+        btn.style.borderColor = isAct ? '#FBBF24' : 'var(--border)';
       });
 
       const list = tag === 'all' ? state.shows2026 : state.shows2026.filter(s => s.tags.includes(tag));
@@ -886,10 +915,10 @@
       const btnStory = document.getElementById('btnModeStory');
       const btnBento = document.getElementById('btnModeBento');
       if (mode === 'story') {
-        btnStory.style.background = '#1ED760'; btnStory.style.color = '#09090B';
+        btnStory.style.background = '#FBBF24'; btnStory.style.color = '#09090B';
         btnBento.style.background = 'transparent'; btnBento.style.color = 'var(--foreground)';
       } else {
-        btnBento.style.background = '#1ED760'; btnBento.style.color = '#09090B';
+        btnBento.style.background = '#FBBF24'; btnBento.style.color = '#09090B';
         btnStory.style.background = 'transparent'; btnStory.style.color = 'var(--foreground)';
       }
     }
@@ -951,7 +980,7 @@
         });
       }
 
-      const palette = ['#1ED760', '#FF5A1F', '#FBBF24', '#EC4899', '#38BDF8'];
+      const palette = ['#FBBF24', '#FB7185', '#93C5FD', '#FDE047', '#FCA5A5'];
       const genreLines = document.getElementById('inpGenres').value.split('\n').map(l => l.trim()).filter(Boolean);
       if (genreLines.length) {
         state.genres = genreLines.slice(0, 5).map((line, i) => {

@@ -548,7 +548,7 @@
     };
 
     const slidesMeta = [
-      { title: 'Boas-vindas (1/2)', subtitle: 'Olá! Retrospectiva ISB 2026', bg: 'linear-gradient(155deg, #07142B 0%, #0E2954 100%)', pattern: 'outlineStems', accent: '#FBBF24' },
+      { title: 'Boas-vindas (1/2)', subtitle: 'Chegou a retrospectiva ISB 2026', bg: 'linear-gradient(155deg, #07142B 0%, #0E2954 100%)', pattern: 'outlineStems', accent: '#FBBF24' },
       { title: 'Quantos Shows? (2/2)', subtitle: '39 shows (Março a Novembro)', bg: 'linear-gradient(155deg, #5C0F1C 0%, #8E1B2E 100%)', pattern: 'verticalStrings', accent: '#FDE68A' },
       { title: 'Minutos & Composições', subtitle: '2.925 min • 312 obras', bg: 'linear-gradient(155deg, #78350F 0%, #B45309 100%)', pattern: 'concentricArcs', accent: '#FFF8EB' },
       { title: '1º & Último Play', subtitle: 'Orfeu → Jony Cay', bg: 'linear-gradient(155deg, #091B38 0%, #163A70 100%)', pattern: 'stageBeams', accent: '#FBBF24' },
@@ -591,16 +591,13 @@
         // FASE 1 DO PRIMEIRO STORIE
         html = `
           <div class="space-y-3">
-            <div class="reveal font-isb-tall text-6xl sm:text-7xl leading-none" style="color:${meta.accent}" ${d(0.05)}>
-              Olá!
+            <div class="reveal text-2xl sm:text-3xl font-extrabold text-white/95 leading-snug" ${d(0.10)}>
+              Chegou a retrospectiva do
             </div>
-            <div class="reveal text-xl sm:text-2xl font-bold text-white/95 leading-snug" ${d(0.45)}>
-              Esta é sua retrospectiva do
-            </div>
-            <div class="reveal font-isb-tall text-5xl sm:text-6xl uppercase leading-[0.86] tracking-tight pt-1" ${d(0.85)}>
+            <div class="reveal font-isb-tall text-6xl sm:text-7xl uppercase leading-[0.86] tracking-tight pt-1" ${d(0.55)}>
               Instrumental<br/>Sesc Brasil
             </div>
-            <div class="reveal font-isb-tall text-7xl sm:text-8xl leading-none pt-1" style="color:${meta.accent}" ${d(1.30)}>
+            <div class="reveal font-isb-tall text-7xl sm:text-8xl leading-none pt-1" style="color:${meta.accent}" ${d(1.05)}>
               2026
             </div>
           </div>
@@ -828,7 +825,7 @@
             </div>
 
             <div class="reveal pt-1 font-isb-mid uppercase tracking-wider text-base" style="color:${meta.accent}" ${d(1.00)}>
-              Que venham muitos anos de ode aos instrumentos!
+              Que venham muitos anos de ode aos instrumentos e aos instrumentistas!
             </div>
           </div>
         `;
